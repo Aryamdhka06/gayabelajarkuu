@@ -18,22 +18,18 @@
       padding: 0;
     }
 
-    /* ==== BACKGROUND FOTO ==== */
    body {
-  background: 
-    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)),  /* lapisan gelap */
-    url('../assets/img/p.jpg'); /* ganti dengan href gambarmu */
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  color: #e8eefc;
-  font-family: "Poppins", sans-serif;
-  padding-bottom: 50px;
-}
+      background: 
+        linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)),
+        url('../assets/img/p.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #e8eefc;
+      font-family: "Poppins", sans-serif;
+      padding-bottom: 50px;
+    }
 
-
-
-    /* ==== NAVBAR (sama kayak halaman tes gaya belajar) ==== */
     .navbar {
       background: rgba(0, 0, 0, 0.7) !important;
       border-bottom: 2px solid #1d74ff;
@@ -46,7 +42,6 @@
       letter-spacing: 1px;
     }
 
-    /* ==== CONTENT ==== */
     .content-box{
       background: var(--glass);
       padding: 32px;
@@ -97,23 +92,20 @@
 
 <body>
 
-  <!-- NAVBAR -->
   <nav class="navbar navbar-dark navbar-expand-lg sticky-top">
     <div class="container">
       <a class="navbar-brand" href="../index.html">GayaBelajarKu</a>
     </div>
   </nav>
 
-  <!-- CONTENT -->
   <div class="container mt-5">
     <div class="content-box">
 
       <h1 class="text-center">Referensi Platform & Sumber Belajar</h1>
       <p class="text-center" style="opacity:.85">
-        Kumpulan platform, buku, artikel, video, dan tools terbaik untuk mendukung proses belajarmu.
+        Kumpulan platform, video, dan tools terbaik untuk mendukung proses belajarmu.
       </p>
 
-      <!-- Search -->
       <div class="row mb-3 align-items-center">
         <div class="col-md-8">
           <div class="search-box">
@@ -121,14 +113,10 @@
             <input id="searchInput" class="form-control bg-transparent border-0 text-white" placeholder="Cari sumber belajar...">
           </div>
         </div>
-        <div class="col-md-4 text-md-end mt-2 mt-md-0">
-        </div>
       </div>
 
-      <!-- START LIST -->
       <div id="refs" class="row g-3">
 
-        <!-- Platforms -->
         <div class="col-12">
           <h3>Platform Kursus & Pembelajaran</h3>
         </div>
@@ -154,7 +142,6 @@
           </div>
         </div>
 
-        <!-- More platforms -->
         <div class="col-md-4">
           <div class="p-3 ref-card rounded-3">
             <h5><a class="ref-link" href="https://udemy.com" target="_blank">Udemy</a></h5>
@@ -176,131 +163,87 @@
           </div>
         </div>
 
-        <!-- Books -->
-        <div class="col-12 mt-3">
-          <h3>Buku & Bacaan</h3>
-        </div>
-
         <div class="col-md-4">
           <div class="p-3 ref-card rounded-3">
-            <h5>"Make It Stick"</h5>
-            <p>Buku penelitian tentang cara belajar paling efektif.</p>
+            <h5><a class="ref-link" href="https://belajar.kemdikbud.go.id/" target="_blank">Rumah Belajar Online</a></h5>
+            <p>Platform resmi Kemendikbud: kelas digital, bank soal, & laboratorium maya.</p>
           </div>
         </div>
 
         <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5>"How We Learn"</h5>
-            <p>Membongkar mitos belajar dan kebiasaan yang benar.</p>
-          </div>
-        </div>
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://id.duolingo.com/" target="_blank">Duolingo</a></h5>
+    <p>Belajar bahasa asing lewat latihan interaktif dan gamifikasi.</p>
+  </div>
+</div>
+
 
         <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5>"Learning How to Learn"</h5>
-            <p>Bacaan ringan tentang teknik belajar praktis.</p>
-          </div>
-        </div>
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://web.perpuskita.id/" target="_blank">PerpusKita</a></h5>
+    <p>Perpustakaan digital Indonesia dengan ribuan konten e-book & konten interaktif</p>
+  </div>
+</div>
 
-        <!-- Articles -->
-        <div class="col-12 mt-3">
-          <h3>Artikel & Penelitian</h3>
-        </div>
 
-        <div class="col-md-6">
-          <div class="p-3 ref-card rounded-3">
-            <h5>Artikel Strategi Belajar</h5>
-            <p>Overview teknik seperti spaced repetition & retrieval practice.</p>
-          </div>
-        </div>
-
-        <div class="col-md-6">
-          <div class="p-3 ref-card rounded-3">
-            <h5>Jurnal Pendidikan & Psikologi</h5>
-            <p>Referensi akademik untuk tugas penelitian.</p>
-          </div>
-        </div>
-
-        <!-- Videos -->
         <div class="col-12 mt-3">
           <h3>Channel & Video Edukasi</h3>
         </div>
 
         <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5><a class="ref-link" href="https://youtube.com/user/khanacademy" target="_blank">Khan Academy</a></h5>
-            <p>Visual + audio yang mudah dipahami.</p>
-          </div>
-        </div>
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://www.youtube.com/@KokBisa" target="_blank">Kok Bisa?</a></h5>
+    <p>Video edukasi ringan dengan penjelasan visual yang mudah dipahami.</p>
+  </div>
+</div>
+
 
         <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5><a class="ref-link" href="https://youtube.com/c/CrashCourse" target="_blank">CrashCourse</a></h5>
-            <p>Edukasi cepat dan menarik.</p>
-          </div>
-        </div>
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://www.youtube.com/@QuipperVideoID" target="_blank">Quipper Video</a></h5>
+    <p>Kanal belajar dengan video pelajaran untuk siswa Indonesia.</p>
+  </div>
+</div>
+
 
         <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5><a class="ref-link" href="https://youtube.com/c/Numberphile" target="_blank">Numberphile</a></h5>
-            <p>Penjelasan matematika lewat visual.</p>
-          </div>
-        </div>
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://www.youtube.com/@Ruangguru" target="_blank">Ruangguru</a></h5>
+    <p>Video pembelajaran dan tips belajar untuk pelajar Indonesia.</p>
+  </div>
+</div>
 
-        <!-- Tools -->
-        <div class="col-12 mt-3">
-          <h3>Tools & Aplikasi</h3>
-        </div>
+<div class="col-md-4">
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://www.youtube.com/@zeniuseducation" target="_blank">Zenius Education</a></h5>
+    <p>Video konsep belajar yang sederhana dan mudah dipahami.</p>
+  </div>
+</div>
 
-        <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5>Anki</h5>
-            <p>Flashcard berbasis Spaced Repetition.</p>
-          </div>
-        </div>
+<div class="col-md-4">
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://www.youtube.com/@AyoMikir" target="_blank">Ayo Mikir</a></h5>
+    <p>Penjelasan dengan visual menarik dan konsep yang mudah dipahami.</p>
+  </div>
+</div>
 
-        <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5>Miro</h5>
-            <p>Untuk mindmap, rencana belajar & brainstorming.</p>
-          </div>
-        </div>
+<div class="col-md-4">
+  <div class="p-3 ref-card rounded-3">
+    <h5><a class="ref-link" href="https://www.youtube.com/@KamuHarusTahu" target="_blank">Kamu Harus Tahu!</a></h5>
+    <p>Konten edukatif dengan gaya cerita yang ringan dan mudah diikuti.</p>
+  </div>
+</div>
 
-        <div class="col-md-4">
-          <div class="p-3 ref-card rounded-3">
-            <h5>Typing.com</h5>
-            <p>Latihan mengetik untuk gaya kinestik.</p>
-          </div>
-        </div>
 
-        <!-- Local -->
-        <div class="col-12 mt-3">
-          <h3>Sumber Lokal</h3>
-        </div>
 
-        <div class="col-md-6">
-          <div class="p-3 ref-card rounded-3">
-            <h5>Belajar.Kemdikbud</h5>
-            <p>Materi resmi pemerintah Indonesia.</p>
-          </div>
-        </div>
-
-        <div class="col-md-6">
-          <div class="p-3 ref-card rounded-3">
-            <h5>Rumah Belajar</h5>
-            <p>Video, modul, & latihan pelajar Indonesia.</p>
-          </div>
-        </div>
 
       </div>
 
     </div>
   </div>
 
-  <!-- Icon -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/js/all.min.js"></script>
 
-  <!-- Search Script -->
   <script>
     const input = document.getElementById("searchInput");
     input.addEventListener("input", function() {
